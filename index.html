@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Callback</title>
+    <style>
+        #container{
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        #card{
+            width: 200px;
+            padding: 20px;
+            margin: 5px;
+            text-align: center;
+            border: 2px, solid;
+            border-radius: 10px;
+        }
+        img{
+            width: 150px
+        }
+    </style>
+</head>
+<body>
+    <center>
+        <h1>Callback</h1>
+        <button id="btn">Show Products</button>
+    </center>
+    <div id="container"></div>
+    <div id="box"></div>
+    <script src="./index.js" type="Module"></script>
+</body>
+</html>
+
+<!--
+callback:
+if an function is passed as an argument inside an another function then it is called callback function,
+argument is called callback functions,
+accepting function is called higher order function.
+
+callback hell:
+the horizontal growth of the function is called callback hell,
+it is not easy to maintain and read the data.
+it is also called pyramid of doom.
+
+inversion of control:
+loosing control of our program
+
+modules:
+larger code divided into smaller parts, its like a reusable.
+
+import - receive the data
+export - send the data
+
+one.js - name student
+
+export default (name, student);
+
+app.js
+
+import {name, student} from './one.js'
+
+type=Module attribute should be wriiten in the script tag
+-->
